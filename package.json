@@ -1,0 +1,47 @@
+{
+  "name": "usaspending-mcp-server",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for exploring USAspending.gov federal spending data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Hayden Tibbals",
+  "homepage": "https://github.com/haydentbs/usaspending-mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haydentbs/usaspending-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haydentbs/usaspending-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "usaspending",
+    "federal-spending",
+    "government-data",
+    "public-finance"
+  ],
+  "bin": {
+    "usaspending-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke": "tsx src/smoke.ts",
+    "test:mcp": "tsx src/test-mcp.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}
